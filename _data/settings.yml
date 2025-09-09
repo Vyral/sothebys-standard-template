@@ -5,9 +5,9 @@ description: >-
 keywords: keyword1, keyword2, keyword3
 share_image: /img/share-image.jpg
 REQUIRED_bottom_mobile:
-  background_color: '#011f47'
+  background_color: '#002349'
   cta_background_color: '#ffffff'
-  button_color: '#0c0c0c'
+  button_color: '#002349'
   font_color: '#ffffff'
   CTAs:
     cta_1_text: 'Call to Action #1'
@@ -420,9 +420,9 @@ site_colors:
   theme_text_color: '#000000'
   main_body_color: '#ffffff'
   main_body_text_color: '#212121'
-  nav_color: '#0c0c0c'
+  nav_color: '#002349'
   nav_font_color: '#ffffff'
-  sidenav_color: '#0c0c0c'
+  sidenav_color: '#002349'
   sidenav_font_color: '#ffffff'
 fonts:
   header_font: Literata
@@ -437,26 +437,26 @@ buttons:
   button_radius_number: 0
   button_padding_width_number: 10
   button_padding_height_number: 15
-  button_border_color: '#000000'
-  button_background_color: '#000000'
+  button_border_color: '#ffffff'
+  button_background_color: '#002349'
   button_text_color: '#ffffff'
-  button_hover_border_color: '#000000'
-  button_hover_background_color: '#000000'
+  button_hover_border_color: '#ffffff'
+  button_hover_background_color: '#002349'
   button_hover_text_color: '#ffffff'
-  light_button_border_color: '#000000'
-  light_button_background_color: '#000000'
+  light_button_border_color: '#ffffff'
+  light_button_background_color: '#002349'
   light_button_text_color: '#ffffff'
-  light_button_hover_border_color: '#000000'
-  light_button_hover_background_color: '#000000'
+  light_button_hover_border_color: '#ffffff'
+  light_button_hover_background_color: '#002349'
   light_button_hover_text_color: '#ffffff'
-  scroll_to_top_button_background_color: '#000000'
-  scroll_to_top_button_border_color: '#000000'
+  scroll_to_top_button_background_color: '#002349'
+  scroll_to_top_button_border_color: '#ffffff'
   scroll_to_top_button_arrow_color: '#ffffff'
   transition: all 0.3s ease
 sidenav:
   transparency: 0.96
 footer:
-  background_color: '#0c0c0c'
+  background_color: '#002349'
   font_color: '#fff'
   socials:
     - icon: /img/icons/youtube.png
