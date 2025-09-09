@@ -425,8 +425,8 @@ site_colors:
   sidenav_color: '#0c0c0c'
   sidenav_font_color: '#ffffff'
 fonts:
-  header_font: Playfair Display
-  body_font: Roboto
+  header_font: Montserrat
+  body_font: Playfair Display
   blog_font: Gelasio
 header_shadow:
   h_shadow: 0px
