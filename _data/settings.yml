@@ -25,7 +25,7 @@ client:
   zip: '68116'
   latitude: '41.2546'
   longitude: '96.1050'
-  phone_display: (925) 555-1234
+  phone_display: 1-925-555-1234
   phone_e164: '+19255551234'
   email: info@companyname.com
   url: www.clientwebsite.com
