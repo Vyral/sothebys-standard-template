@@ -258,7 +258,7 @@ about:
     youtube_code: NpEaa2P7qZI
   image:
     enabled: true
-    path: /img/placeholder-video.jpg
+    path: /uploads/sothebys-about-img.webp
     width: 800
   markdown: >-
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa id
