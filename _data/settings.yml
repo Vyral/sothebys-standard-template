@@ -61,7 +61,7 @@ CTAS:
 sidebar_CTAs:
   - title: 'Call to Action #2 '
     video:
-      enabled: true
+      enabled: false
       path: /uploads/CTA2.mp4
     image: /uploads/sothebys-cta1-img.webp
     text: >-
@@ -75,7 +75,7 @@ sidebar_CTAs:
     add_button_to_hero: false
   - title: 'Call to Action #3'
     video:
-      enabled: true
+      enabled: false
       path: /uploads/CTA3.mp4
     image: /uploads/sothebys-cta2-img.webp
     text: >-
