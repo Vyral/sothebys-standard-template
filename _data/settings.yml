@@ -549,6 +549,7 @@ _inputs:
     - Inter
     - Montserrat
     - Poppins
+    - Literata
   images.navbar-logo-spacing:
     type: select
     options:
