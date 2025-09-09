@@ -308,7 +308,7 @@ benefits_section:
   svg_icon_color: gray
 testimonials:
   enabled: true
-  header_text: Client Testimonials
+  header_text: What Our Clients Are Saying...
   background_color_1: '#f2f2f2'
   background_color_2: white
   font_color: '#000000'
@@ -777,7 +777,7 @@ _inputs:
         - Inter
         - Montserrat
         - Poppins
-        - Literata 
+        - Literata
   typography.hero:
     label: Hero
     type: object
