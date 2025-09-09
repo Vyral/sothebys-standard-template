@@ -322,7 +322,7 @@ testimonials:
         enabled: true
         path: /uploads/testimonial-1.mp4
         upload_date: 2025-01-01 00:00:00
-      image: /img/16x9-placeholder.png
+      image: /uploads/sothebys-testimonials01-img.webp
       link: '#'
     - text: >-
         "You'll put a client testimonial here of one of your best customers that
@@ -333,7 +333,7 @@ testimonials:
         enabled: true
         path: /uploads/testimonial-2.mp4
         upload_date: 2025-01-01 00:00:00
-      image: /img/16x9-placeholder.png
+      image: /uploads/sothebys-testimonials02-img.webp
       link: '#'
     - text: >-
         "You'll put a client testimonial here of one of your best customers that
@@ -344,7 +344,7 @@ testimonials:
         enabled: true
         path: /uploads/testimonial-3.mp4
         upload_date: 2025-01-01 00:00:00
-      image: /img/16x9-placeholder.png
+      image: /uploads/sothebys-testimonials03-img.webp
       link: '#'
 photo_wall:
   enabled: true
