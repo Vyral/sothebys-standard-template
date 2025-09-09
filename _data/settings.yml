@@ -63,7 +63,7 @@ sidebar_CTAs:
     video:
       enabled: true
       path: /uploads/CTA2.mp4
-    image: /img/dummy-image.png
+    image: /uploads/sothebys-cta1-img.webp
     text: >-
       You have under 160 characters to explain exactly what someone will get
       when they take your call to an action.
@@ -77,7 +77,7 @@ sidebar_CTAs:
     video:
       enabled: true
       path: /uploads/CTA3.mp4
-    image: /img/dummy-image.png
+    image: /uploads/sothebys-cta2-img.webp
     text: >-
       You have under 160 characters to explain exactly what someone will get
       when they take your call to an action.
