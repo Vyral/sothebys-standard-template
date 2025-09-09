@@ -432,7 +432,7 @@ header_shadow:
   h_shadow: 0px
   w_shadow: 2px
   shadow_spread: 7px
-  shadow_color: transparent
+  shadow_color: '#000000'
 buttons:
   button_radius_number: 0
   button_padding_width_number: 10
@@ -532,7 +532,7 @@ typography:
       font_size: 4.8
       line_height: 1.3
       font_weight: 500
-      letter_spacing: 0
+      letter_spacing: 1
     subheadline:
       font_size: 2.4
       line_height: 1.5
