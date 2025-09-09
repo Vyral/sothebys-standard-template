@@ -457,7 +457,7 @@ sidenav:
   transparency: 0.96
 footer:
   background_color: '#002349'
-  font_color: '#fff'
+  font_color: '#ffffff'
   socials:
     - icon: /img/icons/youtube.png
       url: https://www.youtube.com/
