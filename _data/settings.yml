@@ -531,7 +531,7 @@ typography:
     headline:
       font_size: 4.8
       line_height: 1.3
-      font_weight: 500
+      font_weight: 400
       letter_spacing: 1
     subheadline:
       font_size: 2.4
