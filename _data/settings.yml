@@ -405,14 +405,14 @@ photo_wall:
     - path: /img/photo-wall/photo-wall-27.jpg
       alt: Photo Wall Image 27
 images:
-  navbar_logo_path: /img/logo-light.png
-  sidenav_logo_path: /img/logo-light.png
-  footer_logo_path: /img/logo-light.png
-  navbar-logo-width: 129
+  navbar_logo_path: /uploads/sothebys-logo-white.webp
+  sidenav_logo_path: /uploads/sothebys-logo-white.webp
+  footer_logo_path: /uploads/sothebys-logo-white.webp
+  navbar-logo-width: 110
   navbar-logo-spacing: tight
   navbar-logo-spacing-custom: 5
   desktop-sidenav-logo-width: 200
-  mobile-sidenav-logo-width: 125
+  mobile-sidenav-logo-width: 11
   footer-logo-width: 250
 site_colors:
   brand_color: '#0c0c0c'
