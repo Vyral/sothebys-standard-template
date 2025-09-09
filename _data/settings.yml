@@ -425,7 +425,7 @@ site_colors:
   sidenav_color: '#002349'
   sidenav_font_color: '#ffffff'
 fonts:
-  header_font: Merriweather
+  header_font: Literata
   body_font: Open Sans
   blog_font: Open Sans
 header_shadow:
