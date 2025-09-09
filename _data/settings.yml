@@ -10,7 +10,7 @@ REQUIRED_bottom_mobile:
   button_color: '#002349'
   font_color: '#ffffff'
   CTAs:
-    cta_1_text: 'Call to Action #1'
+    cta_1_text: Book a Call
     cta_1_link: '#'
     cta_2_text: Newsletter Signup
     cta_2_link: '#'
