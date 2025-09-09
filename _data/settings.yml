@@ -319,7 +319,7 @@ testimonials:
         you solving it."
       name: John Doe
       video:
-        enabled: true
+        enabled: false
         path: /uploads/testimonial-1.mp4
         upload_date: 2025-01-01 00:00:00
       image: /uploads/sothebys-testimonials01-img.webp
@@ -330,7 +330,7 @@ testimonials:
         you solving it."
       name: John Doe
       video:
-        enabled: true
+        enabled: false
         path: /uploads/testimonial-2.mp4
         upload_date: 2025-01-01 00:00:00
       image: /uploads/sothebys-testimonials02-img.webp
@@ -341,7 +341,7 @@ testimonials:
         you solving it."
       name: John Doe
       video:
-        enabled: true
+        enabled: false
         path: /uploads/testimonial-3.mp4
         upload_date: 2025-01-01 00:00:00
       image: /uploads/sothebys-testimonials03-img.webp
