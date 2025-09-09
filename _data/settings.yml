@@ -549,7 +549,6 @@ _inputs:
     - Inter
     - Montserrat
     - Poppins
-    - Literata
   images.navbar-logo-spacing:
     type: select
     options:
@@ -749,7 +748,6 @@ _inputs:
         - Inter
         - Montserrat
         - Poppins
-        - Literata
   fonts.body_font:
     type: select
     options:
@@ -763,7 +761,6 @@ _inputs:
         - Inter
         - Montserrat
         - Poppins
-        - Literata
   fonts.blog_font:
     type: select
     options:
@@ -777,7 +774,6 @@ _inputs:
         - Inter
         - Montserrat
         - Poppins
-        - Literata
   typography.hero:
     label: Hero
     type: object
