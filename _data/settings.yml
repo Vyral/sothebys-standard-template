@@ -410,7 +410,7 @@ images:
   footer_logo_path: /uploads/sothebys-logo-white.webp
   navbar-logo-width: 140
   navbar-logo-spacing: custom
-  navbar-logo-spacing-custom: 5
+  navbar-logo-spacing-custom: 0.1
   desktop-sidenav-logo-width: 200
   mobile-sidenav-logo-width: 11
   footer-logo-width: 250
