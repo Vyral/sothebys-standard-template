@@ -440,7 +440,7 @@ buttons:
   button_border_color: '#999999'
   button_background_color: '#002349'
   button_text_color: '#ffffff'
-  button_hover_border_color: '#ffffff'
+  button_hover_border_color: '#999999'
   button_hover_background_color: '#002349'
   button_hover_text_color: '#ffffff'
   light_button_border_color: '#999999'
