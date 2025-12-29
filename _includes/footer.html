@@ -132,7 +132,12 @@
 					{% for social in site.data.settings.footer.socials %}
 					{% if social.url %}
 					<a href="{{ social.url }}" aria-label="Link to {{ social.url }}" target="_blank">
-						<img src="{{ site.baseurl }}{{ social.icon }}" alt="Link to {{ social.url }}" width="35" height="35" loading="lazy" />
+						
+						{% if social.svg %}
+							{{ social.svg | raw }}
+						{% else %}
+							<img src="{{ site.baseurl }}{{ social.icon }}" alt="Link to {{ social.url }}" width="35" height="35" loading="lazy" />
+						{% endif %}
 					</a>
 					{% endif %}
 					{% endfor %}
