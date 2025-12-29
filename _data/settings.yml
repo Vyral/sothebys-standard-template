@@ -261,8 +261,8 @@ about:
     path: /uploads/sothebys-about-img.webp
     width: 800
   markdown: >-
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa id
-    sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa
+    id sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
     amet, interdum velit. Sed commodo eros mi, nec finibus dui dapibus ac. In
     lobortis elit a nisl vulputate vulputate. Morbi aliquam consequat sapien
     imperdiet pellentesque. Cras ac cursus erat. Ut non quam imperdiet, gravida
@@ -273,27 +273,21 @@ about:
     nulla quam. Donec felis nunc, interdum a turpis id, placerat vulputate
     ipsum. Sed eu lectus tempus, congue nisl a, scelerisque dui. Praesent sed
     elit a elit dapibus aliquam. Sed vulputate, ex quis fringilla suscipit, urna
-    nunc convallis magna.
-
-
-    1. List item.
-
-    2. List item.
-
-    3. List item.
-
-    4. List item.
-
-    5. List item.
-
-
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa id
-    sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
-    amet, interdum velit. Sed commodo eros mi, nec finibus dui dapibus ac. In
-    lobortis elit a nisl vulputate vulputate. Morbi aliquam consequat sapien
-    imperdiet pellentesque. Cras ac cursus erat. Ut non quam imperdiet, gravida
-    nisl ac, ultricies nulla. Duis pulvinar placerat mauris in iaculis. Nulla
-    nunc velit, ullamcorper ut egestas sit amet, sodales quis tortor.
+    nunc convallis magna.</p><p>Lorem ipsum dolor sit amet, consectetur
+    adipiscing elit. Etiam in massa id sem tincidunt tempor. Nunc porttitor
+    neque convallis, pulvinar sapien sit amet, interdum velit. Sed commodo eros
+    mi, nec finibus dui dapibus ac. In lobortis elit a nisl vulputate vulputate.
+    Morbi aliquam consequat sapien imperdiet pellentesque. Cras ac cursus erat.
+    Ut non quam imperdiet, gravida nisl ac, ultricies nulla. Duis pulvinar
+    placerat mauris in iaculis. Nulla nunc velit, ullamcorper ut egestas sit
+    amet, sodales quis tortor.</p><p>Lorem ipsum dolor sit amet, consectetur
+    adipiscing elit. Etiam in massa id sem tincidunt tempor. Nunc porttitor
+    neque convallis, pulvinar sapien sit amet, interdum velit. Sed commodo eros
+    mi, nec finibus dui dapibus ac. In lobortis elit a nisl vulputate vulputate.
+    Morbi aliquam consequat sapien imperdiet pellentesque. Cras ac cursus erat.
+    Ut non quam imperdiet, gravida nisl ac, ultricies nulla. Duis pulvinar
+    placerat mauris in iaculis. Nulla nunc velit, ullamcorper ut egestas sit
+    amet, sodales quis tortor.</p>
 benefits_section:
   enabled: true
   background_color: white
@@ -409,8 +403,8 @@ images:
   sidenav_logo_path: /uploads/sothebys-logo-white.webp
   footer_logo_path: /uploads/sothebys-logo-white.webp
   navbar-logo-width: 140
-  navbar-logo-spacing: tight
-  navbar-logo-spacing-custom: 5
+  navbar-logo-spacing: custom
+  navbar-logo-spacing-custom: 0.5
   desktop-sidenav-logo-width: 200
   mobile-sidenav-logo-width: 11
   footer-logo-width: 250
@@ -439,19 +433,19 @@ buttons:
   button_padding_height_number: 15
   button_border_color: '#999999'
   button_background_color: '#002349'
-  button_text_color: '#ffffff'
-  button_hover_border_color: '#ffffff'
+  button_text_color: '#999999'
+  button_hover_border_color: '#999999'
   button_hover_background_color: '#002349'
-  button_hover_text_color: '#ffffff'
+  button_hover_text_color: '#999999'
   light_button_border_color: '#999999'
   light_button_background_color: '#002349'
-  light_button_text_color: '#ffffff'
+  light_button_text_color: '#999999'
   light_button_hover_border_color: '#999999'
   light_button_hover_background_color: '#002349'
-  light_button_hover_text_color: '#ffffff'
+  light_button_hover_text_color: '#999999'
   scroll_to_top_button_background_color: '#002349'
   scroll_to_top_button_border_color: '#999999'
-  scroll_to_top_button_arrow_color: '#ffffff'
+  scroll_to_top_button_arrow_color: '#999999'
   transition: all 0.3s ease
 sidenav:
   transparency: 0.96
