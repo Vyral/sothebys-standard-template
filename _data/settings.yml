@@ -261,8 +261,8 @@ about:
     path: /uploads/sothebys-about-img.webp
     width: 800
   markdown: >-
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa id
-    sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa
+    id sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
     amet, interdum velit. Sed commodo eros mi, nec finibus dui dapibus ac. In
     lobortis elit a nisl vulputate vulputate. Morbi aliquam consequat sapien
     imperdiet pellentesque. Cras ac cursus erat. Ut non quam imperdiet, gravida
@@ -273,27 +273,21 @@ about:
     nulla quam. Donec felis nunc, interdum a turpis id, placerat vulputate
     ipsum. Sed eu lectus tempus, congue nisl a, scelerisque dui. Praesent sed
     elit a elit dapibus aliquam. Sed vulputate, ex quis fringilla suscipit, urna
-    nunc convallis magna.
-
-
-    1. List item.
-
-    2. List item.
-
-    3. List item.
-
-    4. List item.
-
-    5. List item.
-
-
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam in massa id
-    sem tincidunt tempor. Nunc porttitor neque convallis, pulvinar sapien sit
-    amet, interdum velit. Sed commodo eros mi, nec finibus dui dapibus ac. In
-    lobortis elit a nisl vulputate vulputate. Morbi aliquam consequat sapien
-    imperdiet pellentesque. Cras ac cursus erat. Ut non quam imperdiet, gravida
-    nisl ac, ultricies nulla. Duis pulvinar placerat mauris in iaculis. Nulla
-    nunc velit, ullamcorper ut egestas sit amet, sodales quis tortor.
+    nunc convallis magna.</p><p>Lorem ipsum dolor sit amet, consectetur
+    adipiscing elit. Etiam in massa id sem tincidunt tempor. Nunc porttitor
+    neque convallis, pulvinar sapien sit amet, interdum velit. Sed commodo eros
+    mi, nec finibus dui dapibus ac. In lobortis elit a nisl vulputate vulputate.
+    Morbi aliquam consequat sapien imperdiet pellentesque. Cras ac cursus erat.
+    Ut non quam imperdiet, gravida nisl ac, ultricies nulla. Duis pulvinar
+    placerat mauris in iaculis. Nulla nunc velit, ullamcorper ut egestas sit
+    amet, sodales quis tortor.</p><p>Lorem ipsum dolor sit amet, consectetur
+    adipiscing elit. Etiam in massa id sem tincidunt tempor. Nunc porttitor
+    neque convallis, pulvinar sapien sit amet, interdum velit. Sed commodo eros
+    mi, nec finibus dui dapibus ac. In lobortis elit a nisl vulputate vulputate.
+    Morbi aliquam consequat sapien imperdiet pellentesque. Cras ac cursus erat.
+    Ut non quam imperdiet, gravida nisl ac, ultricies nulla. Duis pulvinar
+    placerat mauris in iaculis. Nulla nunc velit, ullamcorper ut egestas sit
+    amet, sodales quis tortor.</p>
 benefits_section:
   enabled: true
   background_color: white
