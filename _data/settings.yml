@@ -431,20 +431,20 @@ buttons:
   button_radius_number: 0
   button_padding_width_number: 10
   button_padding_height_number: 15
-  button_border_color: '#c7ac62'
+  button_border_color: '#c29b40'
   button_background_color: '#002349'
   button_text_color: '#ffffff'
-  button_hover_border_color: '#c7ac62'
+  button_hover_border_color: '#c29b40'
   button_hover_background_color: '#002349'
   button_hover_text_color: '#ffffff'
-  light_button_border_color: '#c7ac62'
+  light_button_border_color: '#c29b40'
   light_button_background_color: '#002349'
   light_button_text_color: '#ffffff'
-  light_button_hover_border_color: '#c7ac62'
+  light_button_hover_border_color: '#c29b40'
   light_button_hover_background_color: '#002349'
   light_button_hover_text_color: '#ffffff'
   scroll_to_top_button_background_color: '#002349'
-  scroll_to_top_button_border_color: '#c7ac62'
+  scroll_to_top_button_border_color: '#c29b40'
   scroll_to_top_button_arrow_color: '#ffffff'
   transition: all 0.3s ease
 sidenav:
