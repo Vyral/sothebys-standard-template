@@ -439,19 +439,19 @@ buttons:
   button_padding_height_number: 15
   button_border_color: '#999999'
   button_background_color: '#002349'
-  button_text_color: '#ffffff'
+  button_text_color: '#999999'
   button_hover_border_color: '#999999'
   button_hover_background_color: '#002349'
-  button_hover_text_color: '#ffffff'
+  button_hover_text_color: '#999999'
   light_button_border_color: '#999999'
   light_button_background_color: '#002349'
-  light_button_text_color: '#ffffff'
+  light_button_text_color: '#999999'
   light_button_hover_border_color: '#999999'
   light_button_hover_background_color: '#002349'
-  light_button_hover_text_color: '#ffffff'
+  light_button_hover_text_color: '#999999'
   scroll_to_top_button_background_color: '#002349'
   scroll_to_top_button_border_color: '#999999'
-  scroll_to_top_button_arrow_color: '#ffffff'
+  scroll_to_top_button_arrow_color: '#999999'
   transition: all 0.3s ease
 sidenav:
   transparency: 0.96
